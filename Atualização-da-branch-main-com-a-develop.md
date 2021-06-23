@@ -1,4 +1,4 @@
-## Caso não possua as branches `develop` e `main`
+## 1. Caso não possua as branches `develop` e `main`
 
 ```sh
 git fetch origin main
@@ -8,21 +8,21 @@ git fech origin develop
 git checkout develop
 ```
 
-## Atualize a `develop`
+## 2. Atualize a `develop`
 
 ```sh
 git checkout develop
 git pull origin develop
 ```
 
-## Atualize a `main`
+## 3. Atualize a `main`
 
 ```sh
 git checkout main
 git pull origin main
 ```
 
-## Realize o `merge` na `main`
+## 4. Realize o `merge` na `main`
 
 ```sh
 git merge develop
